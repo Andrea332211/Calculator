@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+   <center> <h2> Calculator</h2></center>
+   <p><b>Hi there! Here's a simple calculator that uses the concept of variables and operators to perform simple calculations.</b></p>
+<style>
+  body {background-color: rgba(179, 255, 0, 0.336) }
+</style>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+
+    <script>
+        var x = 10;
+        var y = 4;
+         var z = x + y;
+        var a = x - y;
+        var b = x * y;
+        var c = x / y;
+        document.getElementById("demo").innerHTML = "The sum is " + z;
+        document.getElementById("demo1").innerHTML = "The result is "  +  a;
+        document.getElementById("demo2").innerHTML ="The product is " + b;
+        document.getElementById("demo3").innerHTML = "The quotient is " + c;
+        x *= 4;
+        document.getElementById("demo4").innerHTML = x;
+    </script>
+</body>
+
+</html>
